@@ -1,5 +1,5 @@
 Test
 
 ```csharp
-Code
+public int TestProperty { get;set; }
 ```
